@@ -7,8 +7,8 @@
 ### Functionality
 * [Card idling]()
 * [Features](Features)
-** [Fast mode](Fast-mode)
-** [Whitelist mode](Whitelist-mode)
+  * [Fast mode](Fast-mode)
+  * [Whitelist mode](Whitelist-mode)
 
 ### Troubleshooting
 * [Troubleshooting and common solutions](Troubleshooting-and-common-solutions)
