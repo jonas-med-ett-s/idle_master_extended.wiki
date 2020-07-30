@@ -1,6 +1,9 @@
 ### Get started
 * [Get started](https://github.com/JonasNilson/idle_master_extended/wiki/Get-started)
 
+### Contribute
+* [Contribute](https://github.com/JonasNilson/idle_master_extended/wiki/Contribute)
+
 ### Functionality
 * [Card idling]()
 * [Fast mode](https://github.com/JonasNilson/idle_master_extended/wiki/Fast-mode)
