@@ -1,5 +1,5 @@
-# Get started
+### Get started
 
-# Functionality
+### Functionality
 
-# Troubleshooting
+### Troubleshooting
