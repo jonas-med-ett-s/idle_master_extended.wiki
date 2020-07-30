@@ -6,6 +6,7 @@
 
 ### Functionality
 * [Card idling]()
+* [Features](Features)
 * [Fast mode](https://github.com/JonasNilson/idle_master_extended/wiki/Fast-mode)
 * [Whitelist mode](https://github.com/JonasNilson/idle_master_extended/wiki/Whitelist-mode)
 
