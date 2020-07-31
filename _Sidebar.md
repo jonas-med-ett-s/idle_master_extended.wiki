@@ -1,4 +1,4 @@
-### [Home]()
+### [Home](/)
 
 ### Get started
 * [Get started](Get-started)
