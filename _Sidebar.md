@@ -1,4 +1,4 @@
-### [Home](/)
+### [Home](/wiki)
 
 ### Get started
 * [Get started](Get-started)
