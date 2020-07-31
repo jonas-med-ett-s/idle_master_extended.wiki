@@ -1,4 +1,4 @@
-### [Home](/wiki)
+### [Home](/JonasNilson/idle_master_extended/wiki)
 
 ### Get started
 * [Get started](Get-started)
