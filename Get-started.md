@@ -9,7 +9,9 @@
 * Let Idle Master idle the games that have cards available
 
 # Configuration
-**Configure** settings (`File > Settings`)
+**Configure** settings to your likings and customize your Idle Master Extended experience
+* Alternative 1: In your Idle Master Extended application: `File > Settings`
+* Alternative 2: By editing the configuration file found under `%USERPROFILE%\AppData\Local\IdleMaster\`
 
 ## Quick login
 * Quick login can be triggered under `File > Settings > General > Quick login`
