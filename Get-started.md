@@ -14,7 +14,7 @@
 * Alternative 2: By editing the configuration file found under `%USERPROFILE%\AppData\Local\IdleMaster\`
 
 ## Quick login
-* Quick login can be triggered under `File > Settings > General > Quick login`
+* **Quick login** can be triggered under `File > Settings > General > Quick login`
 
 ## Steam status
 * Make sure Steam is **running**
