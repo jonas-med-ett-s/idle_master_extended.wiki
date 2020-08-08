@@ -1,6 +1,7 @@
 Welcome to the idle_master_extended wiki!
 
-Make sure you understand what Steam Trading Cards are all about: https://support.steampowered.com/kb_article.php?ref=9829-TAFK-1655
+Make sure you understand what Steam Trading Cards are all about:
+* [Steam Knowledge Base: Steam Trading Cards](https://support.steampowered.com/kb_article.php?ref=9829-TAFK-1655)
 
 # Table of content
 
