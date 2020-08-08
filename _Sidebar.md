@@ -11,6 +11,7 @@
 * [Features](Features)
   * [Fast mode](Fast-mode)
   * [Whitelist mode](Whitelist-mode)
+  * [Quick login](Quick-login)
 
 ### Troubleshooting
 * [Troubleshooting and common solutions](Troubleshooting-and-common-solutions)
