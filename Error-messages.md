@@ -9,6 +9,6 @@ System.NullReferenceException: Object reference not set to an instance of an obj
 ```
 
 ```
-Badge -> LoadBadgesAsync, for profile = https://steamcommunity.com/profiles/76561197993177120
+Badge -> LoadBadgesAsync, for profile = https://steamcommunity.com/profiles/<id>
 System.Exception: Response is null or empty. Added (+1) to RetryCount
 ```
