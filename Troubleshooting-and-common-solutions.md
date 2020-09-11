@@ -1,7 +1,5 @@
 * Make sure you are eligeable for card drops:
-  * https://steamcommunity.com/tradingcards/
-  * https://steamcommunity.com/tradingcards/faq/
-  * https://steamcommunity.com/my/badges
+  * [Idling complete](Idling-complete)
 * Idle Master Steam Group:
   * ⭐ [Read this Thread before posting, it saves time](https://steamcommunity.com/groups/idlemastery/discussions/0/152392786912268315/) 
   * 🔧 [How To Fix Most Idle Master + Steam problems](https://steamcommunity.com/groups/idlemastery/discussions/0/133257636766989675/)
