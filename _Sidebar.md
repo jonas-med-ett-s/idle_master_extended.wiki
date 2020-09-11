@@ -15,4 +15,5 @@
 
 ### Troubleshooting
 * [Troubleshooting and common solutions](Troubleshooting-and-common-solutions)
+* [Idling complete](Idling-complete)
 * [Error messages](Error-messages)
