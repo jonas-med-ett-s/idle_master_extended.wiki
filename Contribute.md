@@ -13,4 +13,4 @@ Contribute directly to the code:
 1. [Create a pull request with the code change](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/proposing-changes-to-your-work-with-pull-requests)
 
 ## Donations
-* [Make a donation to the developer](Donate)
+* [Make a donation](Donate)
