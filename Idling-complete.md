@@ -1,7 +1,7 @@
 Does your Idle Master Extended application window say `Idling complete`? Then you most likely have no more card drops to gain from your games.
 
 On the other hand, if you don't care about card drops and just want to idle games for hours you can look here:
-* [Whitelist mode](Whitelist-mode).
+* [Whitelist mode](Whitelist-mode)
 
 # Make sure you are eligible for card drops
 
