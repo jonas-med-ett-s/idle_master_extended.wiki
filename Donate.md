@@ -1,8 +1,9 @@
 # Steam
-Send me a donation on Steam by using my Steam Trade link:
-* https://steamcommunity.com/tradeoffer/new/?partner=180303553&token=gOgA5lWk
+Send me a donation on Steam:
+* Steam ID `JonasNilson`: https://steamcommunity.com/id/JonasNilson
+* Trade link: https://steamcommunity.com/tradeoffer/new/?partner=180303553&token=gOgA5lWk
 
-**Note**: Only use the trade link directly from here to avoid fake accounts.
+**Note**: Only use the trade link directly from here to avoid fake accounts. 
 
 # Other ways
 (TODO)
