@@ -5,6 +5,7 @@
 
 ### Contribute
 * [Contribute](Contribute)
+* [Donate](Donate)
 
 ### Functionality
 * [Card idling]()
