@@ -1,4 +1,4 @@
-Welcome to the idle_master_extended wiki!
+# Welcome to the Idle Master Extended wiki!
 
 Make sure you understand what Steam Trading Cards are all about:
 * [Steam Knowledge Base: Steam Trading Cards](https://support.steampowered.com/kb_article.php?ref=9829-TAFK-1655)
@@ -12,6 +12,7 @@ Make sure you understand what Steam Trading Cards are all about:
 
 ### Contribute
 * [Contribute](Contribute)
+* [Donate](Donate)
 
 ### Functionality
 * [Card idling]()
