@@ -2,6 +2,7 @@
 
 ### Get started
 * [Get started](Get-started)
+* [Interface](Interface)
 
 ### Contribute
 * [Contribute](Contribute)
