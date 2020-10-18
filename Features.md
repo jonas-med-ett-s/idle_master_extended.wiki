@@ -41,7 +41,7 @@ Idle Master Extended comes with a few extensions and fixes in comparison to the 
 * **Updated Steamworks.NET** (https://steamworks.github.io): Includes the latest version of Steamworks.NET (v11.0.0) (available here: https://github.com/rlabrecque/Steamworks.NET/releases), which no longer requires `CSteamworks.dll`.
 
 
-* **Cookies and HTTPS**: All links within the application uses the `HTTPS` protocol and the cookie has been updated to include *steamLoginSecure*. The browser window used to login to Steam displays more information about the site being visited.
+* **Cookies and HTTPS**: All links within the application uses the `HTTPS` protocol and the cookie has been updated to include `steamLoginSecure`. The browser window used to login to Steam displays more information about the site being visited.
 
 
 * **Additional fixes**: For example, previously the "current badge" was skipped when changing from individual game idling to simultaneous idling - it should now work as intended.
