@@ -9,7 +9,6 @@
 * [Donate](Donate)
 
 ### Functionality
-* [Card idling]()
 * [Features](Features)
   * [Fast mode](Fast-mode)
   * [Whitelist mode](Whitelist-mode)
