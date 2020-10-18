@@ -16,7 +16,6 @@ Make sure you understand what Steam Trading Cards are all about:
 * [Donate](Donate)
 
 ### Functionality
-* [Card idling]()
 * [Features](Features)
   * [Fast mode](Fast-mode)
   * [Whitelist mode](Whitelist-mode)
