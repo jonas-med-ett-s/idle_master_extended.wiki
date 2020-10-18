@@ -3,6 +3,10 @@
 Make sure you understand what Steam Trading Cards are all about:
 * [Steam Knowledge Base: Steam Trading Cards](https://support.steampowered.com/kb_article.php?ref=9829-TAFK-1655)
 
+## Interface
+![image](https://user-images.githubusercontent.com/5990550/96368560-a3534300-1154-11eb-82b0-d5b452f7a7cf.png)
+![image](https://user-images.githubusercontent.com/5990550/96368601-df86a380-1154-11eb-9db1-86be67f2a2ba.png)
+
 # Table of content
 
 ### [Home](/JonasNilson/idle_master_extended/wiki)
