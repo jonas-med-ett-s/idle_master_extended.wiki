@@ -16,7 +16,17 @@ Enter your Steam credentials, and potentially your Steam Guard code (if you have
 * ![image](https://user-images.githubusercontent.com/5990550/96624690-5d8daa80-130d-11eb-8b76-0830501886fb.png)
 
 ## Cookies
-One quick way to make it work without going through the login process is to extract the cookie data you have on the Steam webpage and paste it into Idle Master (steamParental is not needed).
+One quick way to make it work without going through the login process is to extract the cookie data you have on the Steam webpage and paste it into Idle Master.
 
-* ![image](https://user-images.githubusercontent.com/5990550/72971767-8c9cdd00-3dca-11ea-80ba-00904920c4b1.png)
+1. Login to the official Steam website
+1. Find your cookie data (Press `F12` > `Application` > `Cookies` > Select the Steam website)
+    * ![image](https://user-images.githubusercontent.com/5990550/96625830-fa047c80-130e-11eb-813b-e0c62bec4393.png)
+1. Open the settings window in Idle Master Extended and click on the lock symbol to display the authentication data fields
+    * ![image](https://user-images.githubusercontent.com/5990550/96626283-94fd5680-130f-11eb-9882-8146bcf6751a.png)
+    * ![image](https://user-images.githubusercontent.com/5990550/96625455-82cee880-130e-11eb-9c10-3ef99d8409f6.png)
+1. Copy and paste the cookie data from your browser into the fields:
+    * `sessionid`
+    * `steamLoginSecure`
+    * (`steamParental` is typically **not** required)
+
 
