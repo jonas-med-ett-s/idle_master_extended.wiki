@@ -9,7 +9,7 @@
 * [Donate](Donate)
 
 ### Functionality
-* [Login methods](Not-able-to-login)
+* [Login methods](Login-methods)
 * [Features](Features)
   * [Fast mode](Fast-mode)
   * [Whitelist mode](Whitelist-mode)
