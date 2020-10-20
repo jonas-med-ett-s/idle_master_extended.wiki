@@ -1,5 +1,7 @@
 * Make sure you are eligeable for card drops:
-  * [Idling complete](Idling-complete)
+    * [Idling complete](Idling-complete)
+    * [Error messages](Error-messages)
+    * [Not able to login](Not-able-to-login)
 * Idle Master Steam Group:
   * ⭐ [Read this Thread before posting, it saves time](https://steamcommunity.com/groups/idlemastery/discussions/0/152392786912268315/) 
   * 🔧 [How To Fix Most Idle Master + Steam problems](https://steamcommunity.com/groups/idlemastery/discussions/0/133257636766989675/)
