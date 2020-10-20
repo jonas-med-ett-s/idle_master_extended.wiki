@@ -16,6 +16,7 @@ Make sure you understand what Steam Trading Cards are all about:
 * [Donate](Donate)
 
 ### Functionality
+* [Login methods](Not-able-to-login)
 * [Features](Features)
   * [Fast mode](Fast-mode)
   * [Whitelist mode](Whitelist-mode)
@@ -25,3 +26,4 @@ Make sure you understand what Steam Trading Cards are all about:
 * [Troubleshooting and common solutions](Troubleshooting-and-common-solutions)
 * [Idling complete](Idling-complete)
 * [Error messages](Error-messages)
+* [Not able to login](Not-able-to-login)
