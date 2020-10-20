@@ -9,11 +9,11 @@
 * [Donate](Donate)
 
 ### Functionality
+* [Login methods](Not-able-to-login)
 * [Features](Features)
   * [Fast mode](Fast-mode)
   * [Whitelist mode](Whitelist-mode)
   * [Quick login](Quick-login)
-* [Login methods](Not-able-to-login)
 
 ### Troubleshooting
 * [Troubleshooting and common solutions](Troubleshooting-and-common-solutions)
