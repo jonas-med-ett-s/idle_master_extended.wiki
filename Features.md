@@ -1,24 +1,22 @@
 Idle Master Extended comes with a few extensions and fixes in comparison to the original Idle Master:
 
 
-* **Fast mode** (`File > Settings > Idling Behavior > Fast mode`): Get your cards faster by automagically switching between simultaneous and individual idling (based on: https://steamcommunity.com/groups/idlemastery/discussions/0/1485487749771924917/)
-  * Read more here: [Fast mode](Fast-mode)
+* **[Fast mode](Fast-mode)** (`File > Settings > Idling Behavior > Fast mode`): Get your cards faster by automagically switching between simultaneous and individual idling (based on: https://steamcommunity.com/groups/idlemastery/discussions/0/1485487749771924917/) 
 
 <p align="center">
   <img src ="https://i.imgur.com/5DSvi3e.jpg"/>
 </p>
 
 
-* **Whitelist mode** (`File > Whitelist` & `File > Settings > Idling Behavior > Whitelist mode`): Add the game's Steam ID to a list and idle any game in your library (v1.5)
-  * Read more here: [Whitelist mode](Whitelist-mode)
+* **[Whitelist mode](Whitelist-mode)** (`File > Whitelist` & `File > Settings > Idling Behavior > Whitelist mode`): Add the game's Steam ID to a list and idle any game in your library (v1.5)
 
 <p align="center">
   <img src ="https://i.imgur.com/CAwgi68.png"/>
 </p>
 
 
-* **Quick login**: (`File > Settings > General > Quick login`) If you have Steam running it is possible to login without entering any credentials
-  * Read more here: [Quick login](Quick-login)
+* **[Quick login](Quick-login)**: (`File > Settings > General > Quick login`) If you have Steam running it is possible to login without entering any credentials
+
 <p align="center">
   <img src ="https://user-images.githubusercontent.com/5990550/98472437-662e1e00-21f3-11eb-8fc0-d14a46f89b37.png"/>
 </p>
@@ -29,7 +27,6 @@ Idle Master Extended comes with a few extensions and fixes in comparison to the 
 <p align="center">
   <img src ="https://i.imgur.com/DM8wnbm.png"/>
 </p>
-
 
 * **Latest release**: Always keep track of the latest release of Idle Master Extended (available in v1.5)
 
