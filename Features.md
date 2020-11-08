@@ -20,7 +20,7 @@ Idle Master Extended comes with a few extensions and fixes in comparison to the 
 * **Quick login**: (`File > Settings > General > Quick login`) If you have Steam running it is possible to login without entering any credentials
   * Read more here: [Quick login](Quick-login)
 <p align="center">
-  <img src ="https://i.imgur.com/6tnHIk4.png"/>
+  <img src ="https://user-images.githubusercontent.com/5990550/98472437-662e1e00-21f3-11eb-8fc0-d14a46f89b37.png"/>
 </p>
 
 
