@@ -17,6 +17,8 @@ Enter your Steam credentials, and potentially your Steam Guard code (if you have
 # Cookies
 One quick way to make it work without going through the login process is to extract the cookie data you have on the Steam webpage and paste it into Idle Master.
 
+Enter your Steam cookie data under `File > Settings > (lock symbol down left)`. Cookie information can be extracted from your browser: https://github.com/JonasNilson/idle_master_extended/issues/27#issuecomment-577597720
+
 1. Login to the official Steam website
 1. Find your cookie data (Press `F12` > `Application` > `Cookies` > Select the Steam website)
     * ![image](https://user-images.githubusercontent.com/5990550/96625830-fa047c80-130e-11eb-813b-e0c62bec4393.png)
