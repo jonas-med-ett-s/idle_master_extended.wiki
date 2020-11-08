@@ -3,7 +3,7 @@
 * **Extract** the zip-file to a folder of your choosing (e.g. `C:/Users/<your user>/Desktop`)
 * **Run** `IdleMaster.exe`
 * **Sign in**
-  * Alternative 1: Quick login is recommended when you have Steam running as you don't have to enter your credentials (can be disabled under `File > Settings > General > Quick login`)
+  * Alternative 1: [Quick-login](Quick-login) is recommended when you have Steam running as you don't have to enter your credentials
   * Alternative 2: Enter your Steam login credentials in the browser window (Note: disable `File > Settings > General > Quick login`)
   * Alternative 3: Enter your Steam cookie data under `File > Settings > (lock symbol down left)`. Cookie information can be extracted from your browser: https://github.com/JonasNilson/idle_master_extended/issues/27#issuecomment-577597720
 * Let Idle Master Extended **idle the games that have cards available**
