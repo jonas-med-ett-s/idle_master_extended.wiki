@@ -5,7 +5,7 @@
   * `JonasNilson`
 * **Steam Community Profile**
   * https://steamcommunity.com/id/JonasNilson
-* **Steam Trade link**
+* **Steam Trade Link**
   * https://steamcommunity.com/tradeoffer/new/?partner=180303553&token=gOgA5lWk
 
 # Other ways
