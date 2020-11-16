@@ -14,7 +14,8 @@ On the other hand, if you don't care about card drops and just want to idle game
 
 * If you see the following you will **not** gain any cards by idling:
   * ![image](https://user-images.githubusercontent.com/5990550/92787800-b599ce80-f3a9-11ea-99c2-c284bc015e0d.png)
-  * Click the link `How do I earn more card drops?` to see more detailed information: ![image](https://user-images.githubusercontent.com/5990550/92927033-44a3f680-f43d-11ea-99ab-db55ca3d5f14.png)
+  * Click the link `How do I earn more card drops?` to see more detailed information: 
+  * ![image](https://user-images.githubusercontent.com/5990550/99274481-ac563380-282a-11eb-93fc-39f9e45faa37.png)
 
 ## Read up on Steam Trading Cards
 * Official Steam Community pages:
