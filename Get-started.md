@@ -9,6 +9,6 @@
 # Configuration
 **Configure** settings to your likings and customize your Idle Master Extended experience
 * Alternative 1: In your Idle Master Extended application: `File > Settings`
-* Alternative 2: By editing the configuration file found under `%USERPROFILE%\AppData\Local\IdleMaster\`
+* Alternative 2: By editing the configuration file found under `%USERPROFILE%\AppData\Local\IdleMasterExtended\`
   * ![image](https://user-images.githubusercontent.com/5990550/96371860-33e54f80-1164-11eb-9300-1d780872b349.png)
 
