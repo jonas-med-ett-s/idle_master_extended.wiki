@@ -6,7 +6,9 @@ Steam ID      | Steam Profile                             | Steam Trade Link
 `JonasNilson` | https://steamcommunity.com/id/JonasNilson | https://steamcommunity.com/tradeoffer/new/?partner=180303553&token=gOgA5lWk
 
 ## 🎁 Donations
-Donate cards, backgrounds, or games directly through Steam. Use the trade link above, or go through the profile link above and select "Offer a trade":
+Donate cards, backgrounds, or games directly through Steam. 
+
+Use the trade link above, or go through the profile link and select "Offer a trade":
 * ![image](https://user-images.githubusercontent.com/5990550/109021767-7b07c200-76bb-11eb-9073-028fb3158827.png)
 
 ## 🏅 Community Awards
