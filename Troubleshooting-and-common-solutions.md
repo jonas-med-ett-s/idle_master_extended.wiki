@@ -2,10 +2,13 @@
     * [Idling complete](Idling-complete)
     * [Error messages](Error-messages)
     * [Not able to login](Not-able-to-login)
+    * [Delete configurations](Delete-configuration-files)
+
 * Idle Master Steam Group:
     * ⭐ [Read this Thread before posting, it saves time](https://steamcommunity.com/groups/idlemastery/discussions/0/152392786912268315/) 
     * 🔧 [How To Fix Most Idle Master + Steam problems](https://steamcommunity.com/groups/idlemastery/discussions/0/133257636766989675/)
     * 🔧 [Temporary solution for IM can't login problem](https://steamcommunity.com/groups/idlemastery/discussions/0/1697168437864920721/)
+
 * GitHub Issues
     * 🔧 [How to idle any game with Idle Master Extended (v1.5)](https://github.com/JonasNilson/idle_master_extended/releases/tag/v1.5)
     * 🔧 [(Legacy) How to idle any game with Idle Master Extended](https://github.com/JonasNilson/idle_master_extended/issues/36)
