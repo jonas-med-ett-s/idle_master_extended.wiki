@@ -7,6 +7,7 @@
   * ![](https://camo.githubusercontent.com/a70848e24d8c1d4db7d508aaa71787ab3c17fd90/68747470733a2f2f692e696d6775722e636f6d2f456f736573446b2e706e67)
 
 # Configuration
-**Configure** settings to your likings and customize your Idle Master Extended experience
-* In your Idle Master Extended application: `File > Settings`. The settings will affect the active [Features available](Features):
+**Configure** settings to your likings and customize your Idle Master Extended experience. The settings will affect the active [Features available](Features).
+
+* In your Idle Master Extended application: `File > Settings`. :
   * ![image](https://user-images.githubusercontent.com/5990550/114885212-bb0b3b80-9e06-11eb-8e89-bb14d7744906.png)
