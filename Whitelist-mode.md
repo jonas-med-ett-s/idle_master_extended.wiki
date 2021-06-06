@@ -16,3 +16,5 @@ Add any game for idling on Steam.
 * Let Idle Master Extended idle the games of your choosing:  
   * ![image](https://user-images.githubusercontent.com/5990550/89712081-cca26680-d98e-11ea-9243-02b1d9a2fee0.png)
 
+## Alternative method
+https://github.com/JonasNilson/idle_master_extended/issues/201
