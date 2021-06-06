@@ -17,4 +17,5 @@ Add any game for idling on Steam.
   * ![image](https://user-images.githubusercontent.com/5990550/89712081-cca26680-d98e-11ea-9243-02b1d9a2fee0.png)
 
 ## Alternative method
-https://github.com/JonasNilson/idle_master_extended/issues/201
+The whitelist is editable through the configuration file:
+* https://github.com/JonasNilson/idle_master_extended/issues/201
