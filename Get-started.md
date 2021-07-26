@@ -1,7 +1,7 @@
 # Step-by-step
 * **Download** the [latest release](https://github.com/JonasNilson/idle_master_extended/releases) (.zip)
 * **Extract** the zip-file to a folder of your choosing (e.g. `C:/Users/<your user>/Desktop`)
-* **Run** `IdleMaster.exe`
+* **Run** `IdleMasterExtended.exe` (previously named "IdleMaster.exe")
 * **Sign in** using one of the [Login methods](Login-methods)
 * **Idle the games that have cards available** (or use the [Whitelist mode](Whitelist-mode) to idle any game)
   * ![](https://camo.githubusercontent.com/a70848e24d8c1d4db7d508aaa71787ab3c17fd90/68747470733a2f2f692e696d6775722e636f6d2f456f736573446b2e706e67)
