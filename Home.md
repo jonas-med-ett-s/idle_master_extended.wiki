@@ -26,6 +26,7 @@ Make sure you understand what Steam Trading Cards are all about:
 
 ### Troubleshooting
 * [Troubleshooting and common solutions](Troubleshooting-and-common-solutions)
-* [Idling complete](Idling-complete)
-* [Error messages](Error-messages)
-* [Not able to login](Not-able-to-login)
+  * [Idling complete](Idling-complete)
+  * [Error messages](Error-messages)
+  * [Not able to login](Not-able-to-login)
+  * [Delete configurations](Delete-configuration-files)
