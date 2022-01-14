@@ -4,8 +4,9 @@ Sometimes when I stumble on some nifty things that relates to Steam Trading Card
 * [Grimm](https://store.steampowered.com/app/252150/Grimm/)
 * [The Descendant](https://store.steampowered.com/app/351940/The_Descendant/)
 
-## 👯‍♂️ Steam groups
+## 👯‍♂️ Steam Community groups
 * [Steam Trading Cards](https://steamcommunity.com/groups/tradingcards)
+    * Official Steam Trading Cards group (created by Valve, administrated by Valve employees)
 * [Idle Master](https://steamcommunity.com/groups/idlemastery)
 * [Badges Collectors](https://steamcommunity.com/groups/BadgesCollectors)
 * [Card Trades](https://steamcommunity.com/groups/card-trading-card-trades)
