@@ -1,16 +1,16 @@
 Sometimes when I stumble on some nifty things that relates to Steam Trading Cards I will add them down below.
 
-## Free games with card drops
+## 👾 Free games with card drops
 * [Grimm](https://store.steampowered.com/app/252150/Grimm/)
 * [The Descendant](https://store.steampowered.com/app/351940/The_Descendant/)
 
-## Steam groups
+## 👯‍♂️ Steam groups
 * [Steam Trading Cards](https://steamcommunity.com/groups/tradingcards)
 * [Idle Master](https://steamcommunity.com/groups/idlemastery)
 * [Badges Collectors](https://steamcommunity.com/groups/BadgesCollectors)
 * [Card Trades](https://steamcommunity.com/groups/card-trading-card-trades)
 
-## Tools and websites
+## 🐱‍👤 Tools and websites
 * [Steam Tools Hub](https://steam.tools/)
     * Lets you find cheap badges to craft and sort your inventory by value
 * [Steam Card Exchange](https://www.steamcardexchange.net/)
