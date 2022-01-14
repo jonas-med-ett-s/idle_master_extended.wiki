@@ -4,6 +4,12 @@ Sometimes when I stumble on some nifty things that relates to Steam Trading Card
 * [Grimm](https://store.steampowered.com/app/252150/Grimm/)
 * [The Descendant](https://store.steampowered.com/app/351940/The_Descendant/)
 
+## Steam groups
+* [Steam Trading Cards](https://steamcommunity.com/groups/tradingcards)
+* [Idle Master](https://steamcommunity.com/groups/idlemastery)
+* [Badges Collectors](https://steamcommunity.com/groups/BadgesCollectors)
+* [Card Trades](https://steamcommunity.com/groups/card-trading-card-trades)
+
 ## Tools and websites
 * [Steam Tools Hub](https://steam.tools/)
     * Lets you find cheap badges to craft and sort your inventory by value
@@ -11,7 +17,3 @@ Sometimes when I stumble on some nifty things that relates to Steam Trading Card
     * Easily preview badges and backgrounds, and allow automated trading with their card bot.
 * [Steam Ladder](https://steamladder.com/)
     * List of the highest level Steam profiles and other related top ladders
-
-## Steam groups
-* [Badges Collectors](https://steamcommunity.com/groups/BadgesCollectors)
-* 
