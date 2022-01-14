@@ -8,6 +8,7 @@ Sometimes when I stumble on some nifty things that relates to Steam Trading Card
 * [Steam Trading Cards](https://steamcommunity.com/groups/tradingcards)
     * Official Steam Trading Cards group (created by Valve, administrated by Valve employees)
 * [Idle Master](https://steamcommunity.com/groups/idlemastery)
+    * Official Idle Master Steam group (anno 2014)
 * [Badges Collectors](https://steamcommunity.com/groups/BadgesCollectors)
 * [Card Trades](https://steamcommunity.com/groups/card-trading-card-trades)
 
