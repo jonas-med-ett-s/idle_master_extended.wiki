@@ -1,4 +1,6 @@
 # Quick Login
+⚠ This feature has been disabled on the Steam login page ⚠
+
 If you have Steam running it is possible to login without entering any credentials. This way of logging avoids having your to enter your Steam credentials into the Idle Master Extended application.
 
 **Note**: in [v1.7](https://github.com/JonasNilson/idle_master_extended/releases/tag/v1.7) the quick login option has been removed from the settings page, but the functionality is still available through the browser window (by the click of a button).
