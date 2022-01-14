@@ -11,11 +11,8 @@ Make sure you understand what Steam Trading Cards are all about:
 
 ### Get started
 * [Get started](Get-started)
+* [Tips and tricks](Tips-and-tricks)
 * [Interface](Interface)
-
-### Contribute
-* [Contribute](Contribute)
-* [Donate](Donate)
 
 ### Functionality
 * [Login methods](Login-methods)
@@ -23,6 +20,10 @@ Make sure you understand what Steam Trading Cards are all about:
   * [Fast mode](Fast-mode)
   * [Whitelist mode](Whitelist-mode)
   * [Quick login](Quick-login)
+
+### Contribute
+* [Contribute](Contribute)
+* [Donate](Donate)
 
 ### Troubleshooting
 * [Troubleshooting and common solutions](Troubleshooting-and-common-solutions)
