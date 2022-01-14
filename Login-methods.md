@@ -1,12 +1,5 @@
 If one login method fails for some reason there are ways to get around them. Currently there are three ways to login using Idle Master Extended: Quick-login, entering credentials (username and password) and by entering your Steam cookies.
 
-# Quick-Login
-Log in by the click of a button without entering any credentials (requires Steam to be running).
-
-* ![image](https://user-images.githubusercontent.com/5990550/98472437-662e1e00-21f3-11eb-8fc0-d14a46f89b37.png)
-
-A more thorough description is available here: [Quick-login](Quick-login)
-
 # Credentials
 Enter your Steam credentials, and potentially your Steam Guard code (if you have protected your account)
 
@@ -29,3 +22,12 @@ Enter your Steam cookie data under . Cookie information can be extracted from yo
     * `sessionid`
     * `steamLoginSecure`
     * (`steamParental` is typically **not** required)
+
+# Quick-Login
+⚠ This feature has been disabled on the Steam login page ⚠
+
+Log in by the click of a button without entering any credentials (requires Steam to be running).
+
+* ![image](https://user-images.githubusercontent.com/5990550/98472437-662e1e00-21f3-11eb-8fc0-d14a46f89b37.png)
+
+A more thorough description is available here: [Quick-login](Quick-login)
