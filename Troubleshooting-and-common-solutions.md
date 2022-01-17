@@ -9,10 +9,10 @@
 
 ## Troubleshooting in the GitHub Issues:
 
-* 🔧 [How to idle any game with Idle Master Extended (v1.5)](https://github.com/JonasNilson/idle_master_extended/releases/tag/v1.5)
-* 🔧 [(Legacy) How to idle any game with Idle Master Extended](https://github.com/JonasNilson/idle_master_extended/issues/36)
-* 🔧 [Free games does not have card drops available](https://github.com/JonasNilson/idle_master_extended/issues/38#issuecomment-604059701)
 * 🔧 [Steam is not running, but actually is](https://github.com/JonasNilson/idle_master_extended/issues/45#issuecomment-611694923)
+* 🔧 [How to idle any game with Idle Master Extended (v1.5)](https://github.com/JonasNilson/idle_master_extended/releases/tag/v1.5)
+* 🔧 [Free games does not have card drops available](https://github.com/JonasNilson/idle_master_extended/issues/38#issuecomment-604059701)
+* 🔧 [(Legacy) How to idle any game with Idle Master Extended](https://github.com/JonasNilson/idle_master_extended/issues/36)
 
 
 ## Troubleshooting in the Idle Master Steam group
