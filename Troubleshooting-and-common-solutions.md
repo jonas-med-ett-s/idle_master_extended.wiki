@@ -1,5 +1,6 @@
 * Some solutions can be found in this Wiki:
     * [Idling complete](Idling-complete)
+    * [Steam is not running](Steam-is-not-running)
     * [Error messages](Error-messages)
     * [Not able to login](Not-able-to-login)
     * [Delete configurations](Delete-configuration-files)
