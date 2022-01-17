@@ -24,8 +24,17 @@ Enter your Steam cookie data under . Cookie information can be extracted from yo
     * (`steamParental` is typically **not** required)
 
 # Quick-Login
-⚠ This feature has been disabled on the Steam login page ⚠
+⚠ This feature has been disabled on the Steam login page and is therefore obsolete and will be removed in a future release ⚠
 
+## Dependency
+Idle Master Extended previously depended on a Javascript function on the Steam login page, `LoginUsingSteamClient`, to perform the "quick login" function - which has recently been removed.
+
+```
+webBrowserAuthentication.Document.InvokeScript("LoginUsingSteamClient", new object[] { "https://steamcommunity.com/" });
+```
+
+
+## (Legacy) Description
 Log in by the click of a button without entering any credentials (requires Steam to be running).
 
 * ![image](https://user-images.githubusercontent.com/5990550/98472437-662e1e00-21f3-11eb-8fc0-d14a46f89b37.png)
