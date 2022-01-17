@@ -1,5 +1,3 @@
-# Quick Login
-
 ⚠ This feature has been disabled on the Steam login page ⚠
 
 ## Dependency
