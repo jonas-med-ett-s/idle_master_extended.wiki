@@ -33,6 +33,9 @@ Idle Master Extended previously depended on a Javascript function on the Steam l
 webBrowserAuthentication.Document.InvokeScript("LoginUsingSteamClient", new object[] { "https://steamcommunity.com/" });
 ```
 
+The current Steam login page Javascript: https://steamcommunity.com/public/shared/javascript/shared_global.js
+
+A cached version of the Javascript function is available here: https://github.com/SteamDB2/Steam-Client/blob/7662b957d1e6a686f98575174df7a29adeadbc64/steamcommunity.com/public/shared/javascript/shared_global.js#L4271
 
 ## (Legacy) Description
 Log in by the click of a button without entering any credentials (requires Steam to be running).
