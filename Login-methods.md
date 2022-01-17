@@ -26,20 +26,4 @@ Enter your Steam cookie data under . Cookie information can be extracted from yo
 # Quick-Login
 ⚠ This feature has been disabled on the Steam login page and is therefore obsolete and will be removed in a future release ⚠
 
-## Dependency
-Idle Master Extended previously depended on a Javascript function on the Steam login page, `LoginUsingSteamClient`, to perform the "quick login" function - which has recently been removed.
-
-```
-webBrowserAuthentication.Document.InvokeScript("LoginUsingSteamClient", new object[] { "https://steamcommunity.com/" });
-```
-
-The current Steam login page Javascript: https://steamcommunity.com/public/shared/javascript/shared_global.js
-
-A cached version of the Javascript function is available here: https://github.com/SteamDB2/Steam-Client/blob/7662b957d1e6a686f98575174df7a29adeadbc64/steamcommunity.com/public/shared/javascript/shared_global.js#L4271
-
-## (Legacy) Description
-Log in by the click of a button without entering any credentials (requires Steam to be running).
-
-* ![image](https://user-images.githubusercontent.com/5990550/98472437-662e1e00-21f3-11eb-8fc0-d14a46f89b37.png)
-
 A more thorough description is available here: [Quick-login](Quick-login)
