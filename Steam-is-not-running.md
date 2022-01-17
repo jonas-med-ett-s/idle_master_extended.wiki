@@ -15,6 +15,7 @@ If you are running `Steam` or `Idle Master Extended` as an administrator this wi
 1. Restart `Steam` or `Idle Master Extended`
 1. Now you should see a valid Steam status in your Idle Master Extended application
 
+Alternative source: [Steam Support: How do I disable Compatibility Mode?](https://help.steampowered.com/en/faqs/view/443B-C1B8-0998-C02A)
 
 ## Solution: Ignore Steam client status
 
