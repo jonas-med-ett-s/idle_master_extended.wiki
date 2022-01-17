@@ -7,7 +7,7 @@
 * [Delete configurations](Delete-configuration-files)
 
 
-## Troubleshooting in the GitHub Issues:
+## Troubleshooting in the GitHub Issues
 
 * 🔧 [Steam is not running, but actually is](https://github.com/JonasNilson/idle_master_extended/issues/45#issuecomment-611694923)
 * 🔧 [How to idle any game with Idle Master Extended (v1.5)](https://github.com/JonasNilson/idle_master_extended/releases/tag/v1.5)
