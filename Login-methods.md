@@ -21,7 +21,7 @@ Enter your Steam cookie data under . Cookie information can be extracted from yo
 1. Copy and paste the cookie data from your browser into the fields:
     * `sessionid`
     * `steamLoginSecure`
-    * (`steamParental` is typically **not** required)
+    * `steamMachineAuth` --> `steamParental` (NOTE: the actual `steamParental` cookie is typically **not** required)
 
 # Quick-Login
 ⚠ This feature has been disabled on the Steam login page and is therefore obsolete and will be removed in a future release ⚠
