@@ -15,3 +15,8 @@ Your drop rate will be depending on your account status.
 
 - [I didnt get any cards after a few hours](https://github.com/JonasNilson/idle_master_extended/issues/306)
 - [I don't get cards/cromos](https://github.com/JonasNilson/idle_master_extended/issues/234)
+
+## How can I stop spamming my friends with games Idle Master Extended starts?
+
+- Alternative A: Change privacy settings on your profile to stay online without your friends knowing which games you are playing
+- Alternative B: Change your current online status to invisible
