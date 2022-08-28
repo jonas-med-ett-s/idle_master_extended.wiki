@@ -22,15 +22,15 @@ One quick way to make it work without going through the login process is to extr
 ## Troubleshooting Cookies
 
 In some situations the `sessionid` and `steamLoginSecure` might not be enough to verify your login and you will get the following message:
-  - ![image](https://user-images.githubusercontent.com/5990550/187064226-cd399b79-020c-497c-bf01-58b1f055f4d2.png)
+    - ![image](https://user-images.githubusercontent.com/5990550/187064226-cd399b79-020c-497c-bf01-58b1f055f4d2.png)
 
 
 1. Do you have parental controls or family view enabled on the Steam account?
-  - Fill in the `steamParental` cookie field.
+    - Fill in the `steamParental` cookie field.
 
 1. Do you have a cookie `steamMachineAuth` in your browser cookies?
-  - Fill that one into the `steamParental` cookie field ([more info here](https://github.com/JonasNilson/idle_master_extended/issues/314#issuecomment-1179745276))
-    - ![image](https://user-images.githubusercontent.com/5990550/96625455-82cee880-130e-11eb-9c10-3ef99d8409f6.png)
+    - Fill that one into the `steamParental` cookie field ([more info here](https://github.com/JonasNilson/idle_master_extended/issues/314#issuecomment-1179745276))
+      - ![image](https://user-images.githubusercontent.com/5990550/96625455-82cee880-130e-11eb-9c10-3ef99d8409f6.png)
 
 
 ---
