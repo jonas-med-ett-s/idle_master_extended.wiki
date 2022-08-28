@@ -47,6 +47,6 @@ Enter your Steam credentials, and potentially your Steam Guard code (if you have
 
 
 # Quick-Login
-⚠ This feature has been disabled on the Steam login page and is therefore obsolete and will be removed in a future release ⚠
+⚠ This feature has been disabled on the website and is therefore obsolete ⚠
 
 A more thorough description is available here: [Quick-login](Quick-login)
