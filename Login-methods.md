@@ -6,7 +6,7 @@ One quick way to make it work without going through the login process is to extr
 
 1. Login to the official Steam website in your default web browser
 
-1. Find your cookie data (Press `F12` > `Application` > `Cookies` > Select the Steam website)
+1. Find your cookie data in your web browser (Press `F12` > `Application` > `Cookies` > Select the Steam website)
     * ![image](https://user-images.githubusercontent.com/5990550/96625830-fa047c80-130e-11eb-813b-e0c62bec4393.png)
 
 1. Open the settings window (`File` > `Settings`) in Idle Master Extended and click on the lock symbol to display the authentication data fields 
@@ -14,16 +14,17 @@ One quick way to make it work without going through the login process is to extr
 
 1. Copy and paste the cookie data from your browser into the fields and press `Update`:
     * `sessionid`
-    * `steamLoginSecure`
+    * `steamLoginSecure` (NOTE: Never share this cookie with anyone. Never! It is more valuable than your password.)
 
 1. Verify that the login was accepted. If not, try the troubleshooting steps described below.
 
 
 ## Troubleshooting Cookies
 
-In some situations the `sessionid` and `steamLoginSecure` might not be enough to verify your login and you will get the following message:
-    - ![image](https://user-images.githubusercontent.com/5990550/187064226-cd399b79-020c-497c-bf01-58b1f055f4d2.png)
+In some situations the `sessionid` and `steamLoginSecure` might not be enough to verify your Steam login and you will get the following message:
+  - ![image](https://user-images.githubusercontent.com/5990550/187064226-cd399b79-020c-497c-bf01-58b1f055f4d2.png)
 
+One of the following will likey help you successfully login with Idle Master Extended:
 
 1. Do you have parental controls or family view enabled on the Steam account?
     - Fill in the `steamParental` cookie field.
