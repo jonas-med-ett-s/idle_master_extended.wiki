@@ -10,4 +10,8 @@ All card drops are handled by the Steam servers. You are not supposed to get all
 ## Why are the card drops so slow? I have waited hours!
 
 The card drop rates are handled by the Steam servers. There is nothing Idle Master Extended can do about that.
+
+Your drop rate will be depending on your account status.
+
 - [I didnt get any cards after a few hours](https://github.com/JonasNilson/idle_master_extended/issues/306)
+- [I don't get cards/cromos](https://github.com/JonasNilson/idle_master_extended/issues/234)
