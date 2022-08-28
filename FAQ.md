@@ -1,6 +1,6 @@
 # Idle Master Extended FAQ
 
-## I don't get all my card drops
+## Why don't I get all the cards for a badge?
 
 All card drops are handled by the Steam servers. You are not supposed to get all the cards from a game:
 - [More details](https://github.com/JonasNilson/idle_master_extended/wiki/Idling-complete)
