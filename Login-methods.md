@@ -12,13 +12,13 @@ One quick way to make it work without going through the login process is to extr
       - ![image](https://user-images.githubusercontent.com/5990550/96625830-fa047c80-130e-11eb-813b-e0c62bec4393.png)
 
 1. Open the Idle Master Extended Authentication Window to insert your cookie credentials:
-  - **Alternative 1**: Press `Log in` in Idle Master Extended ([version v1.8.0 and above](https://github.com/JonasNilson/idle_master_extended/releases/tag/v1.8.0))
-  - **Alternative 2**: Open the settings window (`File` > `Settings`) in Idle Master Extended and click on the lock symbol to display the authentication data fields 
-    * ![image](https://user-images.githubusercontent.com/5990550/96626283-94fd5680-130f-11eb-9882-8146bcf6751a.png)
+    - **Alternative 1**: Press `Log in` in Idle Master Extended ([version v1.8.0 and above](https://github.com/JonasNilson/idle_master_extended/releases/tag/v1.8.0))
+    - **Alternative 2**: Open the settings window (`File` > `Settings`) in Idle Master Extended and click on the lock symbol to display the authentication data fields 
+      - ![image](https://user-images.githubusercontent.com/5990550/96626283-94fd5680-130f-11eb-9882-8146bcf6751a.png)
 
 1. Copy and paste the cookie data from your browser into the fields and press `Update`:
-    * `sessionid`
-    * `steamLoginSecure` (NOTE: Never share this cookie with anyone. Never! It is more valuable than your password.)
+    - `sessionid`
+    - `steamLoginSecure` (NOTE: Never share this cookie with anyone. Never! It is more valuable than your password.)
 
 1. Verify that the login was accepted. If not, try the troubleshooting steps described below.
 
