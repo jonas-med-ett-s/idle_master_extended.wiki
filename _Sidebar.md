@@ -19,6 +19,7 @@
 * [Donate](Donate)
 
 ### Troubleshooting
+* [Frequently Asked Questions](FAQ)
 * [Troubleshooting and common solutions](Troubleshooting-and-common-solutions)
   * [Idling complete](Idling-complete)
   * [Steam is not running](Steam-is-not-running)
