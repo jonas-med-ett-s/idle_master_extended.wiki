@@ -37,7 +37,7 @@ One of the following will likey help you successfully login with Idle Master Ext
 
 ---
 
-# Credentials
+# Credentials (not available)
 ⚠ Steam no longer allows IE based browsers to log in: https://github.com/JonasNilson/idle_master_extended/issues/307 ⚠
 
 Enter your Steam credentials, and potentially your Steam Guard code (if you have protected your account)
@@ -47,7 +47,7 @@ Enter your Steam credentials, and potentially your Steam Guard code (if you have
 * ![image](https://user-images.githubusercontent.com/5990550/96624690-5d8daa80-130d-11eb-8b76-0830501886fb.png)
 
 
-# Quick-Login
+# Quick-Login (not available)
 ⚠ This feature has been disabled on the website and is therefore obsolete ⚠
 
 A more thorough description is available here: [Quick-login](Quick-login)
