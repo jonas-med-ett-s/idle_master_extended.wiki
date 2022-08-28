@@ -2,15 +2,16 @@ If one login method fails for some reason there are ways to get around them. Cur
 
 
 # Cookies
-One quick way to make it work without going through the login process is to extract the cookie data you have on the Steam webpage and paste it into Idle Master.
+One quick way to make it work without going through the login process is to extract the cookie data you have on the Steam webpage and paste it into Idle Master Extended. Cookie information can be extracted from your browser.
 
-Enter your Steam cookie data under . Cookie information can be extracted from your browser: https://github.com/JonasNilson/idle_master_extended/issues/27#issuecomment-577597720
+1. Login to the official Steam website in your default web browser
 
-1. Login to the official Steam website
 1. Find your cookie data (Press `F12` > `Application` > `Cookies` > Select the Steam website)
     * ![image](https://user-images.githubusercontent.com/5990550/96625830-fa047c80-130e-11eb-813b-e0c62bec4393.png)
+
 1. Open the settings window (`File` > `Settings`) in Idle Master Extended and click on the lock symbol to display the authentication data fields 
     * ![image](https://user-images.githubusercontent.com/5990550/96626283-94fd5680-130f-11eb-9882-8146bcf6751a.png)
+
 1. Copy and paste the cookie data from your browser into the fields:
     * `sessionid`
     * `steamLoginSecure`
