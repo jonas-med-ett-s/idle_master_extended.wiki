@@ -18,5 +18,6 @@ Your drop rate will be depending on your account status.
 
 ## How can I stop spamming my friends with games Idle Master Extended starts?
 
-- Alternative A: Change privacy settings on your profile to stay online without your friends knowing which games you are playing
-- Alternative B: Change your current online status to invisible
+- **Alternative A**: Change privacy settings on your profile to stay online without your friends knowing which games you are playing
+  - https://github.com/JonasNilson/idle_master_extended/issues/346
+- **Alternative B**: Change your current online status to invisible
