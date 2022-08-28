@@ -1,7 +1,7 @@
 If one login method fails for some reason there are ways to get around them. Currently there are three ways to login using Idle Master Extended: Quick-login, entering credentials (username and password) and by entering your Steam cookies.
 
 
-# Cookies
+# 🍪 Cookies
 One quick way to make it work without going through the login process is to extract the cookie data you have on the Steam webpage and paste it into Idle Master Extended. Cookie information can be extracted from your browser.
 
 1. Login to the official Steam website in your default web browser
