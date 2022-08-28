@@ -12,11 +12,17 @@ One quick way to make it work without going through the login process is to extr
 1. Open the settings window (`File` > `Settings`) in Idle Master Extended and click on the lock symbol to display the authentication data fields 
     * ![image](https://user-images.githubusercontent.com/5990550/96626283-94fd5680-130f-11eb-9882-8146bcf6751a.png)
 
-1. Copy and paste the cookie data from your browser into the fields:
+1. Copy and paste the cookie data from your browser into the fields and press `Update`:
     * `sessionid`
     * `steamLoginSecure`
-    * `steamMachineAuth` --> `steamParental` ([more info here](https://github.com/JonasNilson/idle_master_extended/issues/314#issuecomment-1179745276)) (NOTE: the actual `steamParental` cookie is typically **not** required)
-    * ![image](https://user-images.githubusercontent.com/5990550/96625455-82cee880-130e-11eb-9c10-3ef99d8409f6.png)
+
+1. Verify that the login was accepted.
+
+## Steam Machine Auth and Steam Parental
+
+In case you get an error message you can try if the following helps:
+- `steamMachineAuth` --> `steamParental` ([more info here](https://github.com/JonasNilson/idle_master_extended/issues/314#issuecomment-1179745276)) (NOTE: the actual `steamParental` cookie is typically **not** required)
+- ![image](https://user-images.githubusercontent.com/5990550/96625455-82cee880-130e-11eb-9c10-3ef99d8409f6.png)
 
 
 # Credentials
