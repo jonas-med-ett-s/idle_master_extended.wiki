@@ -1,4 +1,4 @@
-Does your Idle Master Extended application window say `Idling complete`? Then you most likely have no more card drops to gain from your games.
+Does your Idle Master Extended application window say `Idling complete`? Or does Idle Master Extended not list all of your games you expect? Then you most likely have no more card drops to gain from your games.
 
 On the other hand, if you don't care about card drops and just want to idle games for hours you can look here:
 * [Whitelist mode](Whitelist-mode)
