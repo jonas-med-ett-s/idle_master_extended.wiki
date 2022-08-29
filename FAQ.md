@@ -16,8 +16,18 @@ Your drop rate will be depending on your account status.
 - [I didnt get any cards after a few hours](https://github.com/JonasNilson/idle_master_extended/issues/306)
 - [I don't get cards/cromos](https://github.com/JonasNilson/idle_master_extended/issues/234)
 
+
 ## How can I stop spamming my friends with games Idle Master Extended starts?
 
 - **Alternative A**: Change privacy settings on your profile to stay online without your friends knowing which games you are playing
   - https://github.com/JonasNilson/idle_master_extended/issues/346
 - **Alternative B**: Change your current online status to invisible
+
+
+## Why is Idle Master Extended marked as malware?
+
+A few security vendors are marking Idle Master Extended as suspicious software based on the behavior of the executable. In short there are parts of the program that some anti-malware vendors consider risky, e.g. creating configuration files in the user directory and dropping `steam-idle.exe` plus `steam_api.dll` on startup.
+
+- More details: [Virustotal report for v1.8.0](https://www.virustotal.com/gui/file/2506efaa1999e2b443caeb9705f8cf095d5e3167ba8ec1a5b51cd07acc2fbfa8/detection)
+  - ![image](https://user-images.githubusercontent.com/5990550/187280023-aac91fdc-afba-4e76-84d5-5b4ae982d8ec.png)
+
