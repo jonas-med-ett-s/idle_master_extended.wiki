@@ -16,6 +16,7 @@ One quick way to make it work without going through the login process is to extr
 1. Copy and paste the cookie data from your browser into the fields and press `Update`:
     - `sessionid`
     - `steamLoginSecure` (NOTE: Never share this cookie with anyone. Never! It is more valuable than your password.)
+    - `steamParental`/`steamMachineAuth` (not required for all accounts, read more below)
 
 1. Verify that the login was accepted. If not, try the troubleshooting steps described below.
 
