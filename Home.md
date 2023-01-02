@@ -21,10 +21,6 @@ Make sure you understand what Steam Trading Cards are all about:
   * [Whitelist mode](Whitelist-mode)
   * [Quick login](Quick-login)
 
-### Contribute
-* [Contribute](Contribute)
-* [Donate](Donate)
-
 ### Troubleshooting
 * [FAQ (Frequently Asked Questions)](FAQ)
 * [Troubleshooting and common solutions](Troubleshooting-and-common-solutions)
@@ -33,3 +29,7 @@ Make sure you understand what Steam Trading Cards are all about:
   * [Error messages](Error-messages)
   * [Not able to login](Not-able-to-login)
   * [Delete configurations](Delete-configuration-files)
+
+### Contribute
+* [Contribute](Contribute)
+* [Donate](Donate)
