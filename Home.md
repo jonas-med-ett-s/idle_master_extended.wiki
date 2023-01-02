@@ -5,8 +5,6 @@ Make sure you understand what Steam Trading Cards are all about:
 
 # Table of content
 
-### [Home](/JonasNilson/idle_master_extended/wiki)
-
 ### [Statistics](wiki/Statistics)
 
 ### Get started
