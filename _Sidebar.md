@@ -1,7 +1,5 @@
 ### [Home](/JonasNilson/idle_master_extended/wiki)
 
-### [Statistics](Statistics)
-
 ### Get started
 - [Get started](Get-started)
 - [Interface](Interface)
