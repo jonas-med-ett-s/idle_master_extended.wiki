@@ -1,7 +1,7 @@
 Idle Master Extended comes with a few extensions and fixes in comparison to the original Idle Master:
 
 
-* **[Fast mode](Fast-mode)** (`File > Settings > Idling Behavior > Fast mode`): Get your cards faster by automagically switching between simultaneous and individual idling (based on: [STEAM GROUP
+- **[Fast mode](Fast-mode)** (`File > Settings > Idling Behavior > Fast mode`): Get your cards faster by automagically switching between simultaneous and individual idling (based on: [STEAM GROUP
 Idle Master > How can I get faster card drop?](https://steamcommunity.com/groups/idlemastery/discussions/0/1485487749771924917/)) 
 
 <p align="center">
@@ -9,37 +9,37 @@ Idle Master > How can I get faster card drop?](https://steamcommunity.com/groups
 </p>
 
 
-* **[Whitelist mode](Whitelist-mode)** (`File > Whitelist` & `File > Settings > Idling Behavior > Whitelist mode`): Add the game's Steam ID to a list and idle any game in your library (v1.5)
+- **[Whitelist mode](Whitelist-mode)** (`File > Whitelist` & `File > Settings > Idling Behavior > Whitelist mode`): Add the game's Steam ID to a list and idle any game in your library (v1.5)
 
 <p align="center">
   <img src ="https://i.imgur.com/CAwgi68.png"/>
 </p>
 
 
-* **[Quick login](Quick-login)**: (**NOTE**: no longer available)
+- **[Quick login](Quick-login)**: (**NOTE**: no longer available)
 
 <p align="center">
   <img src ="https://user-images.githubusercontent.com/5990550/98472437-662e1e00-21f3-11eb-8fc0-d14a46f89b37.png"/>
 </p>
 
 
-* **Dark theme** (`File > Settings > General > Dark theme`): Applies color changes to several of the interface components to better match the Steam interface color scheme.
+- **Dark theme** (`File > Settings > General > Dark theme`): Applies color changes to several of the interface components to better match the Steam interface color scheme.
 
 <p align="center">
   <img src ="https://i.imgur.com/DM8wnbm.png"/>
 </p>
 
-* **Latest release**: Always keep track of the latest release of Idle Master Extended (available in v1.5)
+- **Latest release**: Always keep track of the latest release of Idle Master Extended (available in v1.5)
 
 <p align="center">
   <img src ="https://i.imgur.com/EosesDk.png"/>
 </p>
 
 
-* **Updated Steamworks.NET** (https://steamworks.github.io): Includes the latest version of Steamworks.NET (v11.0.0) (available here: https://github.com/rlabrecque/Steamworks.NET/releases), which no longer requires `CSteamworks.dll`.
+- **Updated Steamworks.NET** (https://steamworks.github.io): Includes the latest version of Steamworks.NET (available here: [rlabrecque/Steamworks.NET](https://github.com/rlabrecque/Steamworks.NET/releases)), which no longer requires `CSteamworks.dll`.
 
 
-* **Cookies and HTTPS**: All links within the application uses the `HTTPS` protocol and the cookie has been updated to include `steamLoginSecure`. The browser window used to login to Steam displays more information about the site being visited.
+- **Cookies and HTTPS**: All links within the application uses the `HTTPS` protocol and the cookie has been updated to include `steamLoginSecure`. The browser window used to login to Steam displays more information about the site being visited.
 
 
-* **Additional fixes**: For example, previously the "current badge" was skipped when changing from individual game idling to simultaneous idling - it should now work as intended.
+- **Additional fixes**: For example, previously the "current badge" was skipped when changing from individual game idling to simultaneous idling - it should now work as intended.
