@@ -1,7 +1,8 @@
 Idle Master Extended comes with a few extensions and fixes in comparison to the original Idle Master:
 
 
-* **[Fast mode](Fast-mode)** (`File > Settings > Idling Behavior > Fast mode`): Get your cards faster by automagically switching between simultaneous and individual idling (based on: https://steamcommunity.com/groups/idlemastery/discussions/0/1485487749771924917/) 
+* **[Fast mode](Fast-mode)** (`File > Settings > Idling Behavior > Fast mode`): Get your cards faster by automagically switching between simultaneous and individual idling (based on: [STEAM GROUP
+Idle Master > How can I get faster card drop?](https://steamcommunity.com/groups/idlemastery/discussions/0/1485487749771924917/)) 
 
 <p align="center">
   <img src ="https://i.imgur.com/5DSvi3e.jpg"/>
