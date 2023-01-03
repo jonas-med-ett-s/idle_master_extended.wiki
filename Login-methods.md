@@ -28,7 +28,7 @@ In some situations the `sessionid` and `steamLoginSecure` might not be enough to
 
 One of the following will likey help you successfully login with Idle Master Extended:
 
-1. Do you have parental controls or [family view](https://store.steampowered.com/parental/set) enabled on the Steam account?
+1. Do you have [Family View / parental controls enabled on the Steam account?](https://store.steampowered.com/parental/set)
     - Fill in the `steamParental` cookie field.
 
 1. Do you have a cookie `steamMachineAuth` in your browser cookies?
