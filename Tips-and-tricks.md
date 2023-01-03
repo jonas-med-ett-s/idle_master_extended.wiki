@@ -1,7 +1,7 @@
 Sometimes when I stumble on some nifty things that relates to Steam Trading Cards I will add them down below.
 
 ## 👾 Free games with card drops
-* [Grimm](https://store.steampowered.com/app/252150/Grimm/)
+* [~~Grimm~~](https://store.steampowered.com/app/252150/Grimm/) (Notice: Grimm is no longer available on the Steam store. )
 * [The Descendant](https://store.steampowered.com/app/351940/The_Descendant/)
 
 ## 👯‍♂️ Steam Community groups
