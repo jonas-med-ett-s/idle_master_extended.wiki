@@ -6,8 +6,10 @@ The current login process of Idle Master Extended is to extract the cookie data 
 
 1. Login to the official Steam website in your default web browser
 
-1. Find your cookie data in your web browser
-    - **Alternative 1**: Use a cookie editor ([Edge](https://microsoftedge.microsoft.com/addons/detail/cookieeditor/neaplmfkghagebokkhpjpoebhdledlfi)) ([Chrome](https://chrome.google.com/webstore/detail/cookie-editor/hlkenndednhfkekhgcdicdfddnkalmdm)) ([Firefox](https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/))
+1. Find your Steam cookie data in your web browser
+    
+   - **Alternative 1**: Use a cookie editor ([Edge](https://microsoftedge.microsoft.com/addons/detail/cookieeditor/neaplmfkghagebokkhpjpoebhdledlfi)) ([Chrome](https://chrome.google.com/webstore/detail/cookie-editor/hlkenndednhfkekhgcdicdfddnkalmdm)) ([Firefox](https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/))
+    
     - **Alternative 2**: Without any browser addon: Press `F12` > `Application` / `Storage` > `Cookies` > Select the Steam website
       - ![image](https://user-images.githubusercontent.com/5990550/96625830-fa047c80-130e-11eb-813b-e0c62bec4393.png)
 
