@@ -1,4 +1,4 @@
-Add any game for idling on Steam.
+Add any game for idling on Steam. This will ignore if the game has card drops remaining or not.
 
 # Step-by-step
 * **Find the Steam game ID**
