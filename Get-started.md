@@ -16,10 +16,8 @@
 
 
 ## Note
-* If you run the executable application from within the zip you're going to have a bad time:
-  * https://github.com/JonasNilson/idle_master_extended/issues/203
-* If you run the application with administration privileges you might have a hard time getting Steam and Idle Master Extended to properly connect:
-  * https://github.com/JonasNilson/idle_master_extended/issues/191
+* [Do not run the executable application from within the zip](https://github.com/JonasNilson/idle_master_extended/issues/203)
+* [Do not run the executable with administration privileges (and do not run Steam with administration privileges)](https://github.com/JonasNilson/idle_master_extended/issues/191)
 
 # Configuration
 **Configure** settings to your likings and customize your Idle Master Extended experience. The settings will affect the active [Features available](Features).
