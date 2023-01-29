@@ -6,7 +6,7 @@
 1. **Extract** the zip-file to a folder of your choosing (e.g. `C:\Users\<Username>\Desktop`)
     * ![image](https://user-images.githubusercontent.com/5990550/149746973-4dd4e62c-e6c7-461f-a6c6-0d54962f8da0.png)
 
-1. **Run** `IdleMasterExtended.exe` (previously named `IdleMaster.exe`)
+1. **Run** `IdleMasterExtended.exe`
     * ![image](https://user-images.githubusercontent.com/5990550/149747459-8d06f484-2c77-4cce-b184-26db57e1c404.png)
 
 1. **Sign in** using one of the [Login methods](Login-methods) (currently the Cookie method is the only one working)
