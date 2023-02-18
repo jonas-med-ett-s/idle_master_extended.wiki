@@ -24,5 +24,5 @@ On the other hand, if you don't care about card drops and just want to idle game
 * Idle Master Steam Group:
   * [Idle Master says 'Idling complete'?](https://steamcommunity.com/groups/idlemastery/discussions/0/1290691937722380084/)
 
-## References
+## GitHub Issues
 - https://github.com/JonasNilson/idle_master_extended/issues/387
