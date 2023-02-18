@@ -2,7 +2,7 @@
 
 Whitelist mode is made to have you fully control the games that Idle Master Extended will start processes for.
 
-This idling mode should mainly be used to idle Steam games for hours. This mode will **ignore** if the game has card drops remaining or not.
+This idling mode should mainly be used to idle Steam games for hours (not card drops). This mode will **ignore** if the game has card drops remaining or not.
 
 # Step-by-step
 * **Find the Steam game ID**
