@@ -9,7 +9,8 @@ All card drops are handled by the Steam servers. You are not supposed to get all
 - [More details](https://github.com/JonasNilson/idle_master_extended/wiki/Idling-complete)
 - [Official Steam Trading Cards FAQ](https://steamcommunity.com/tradingcards/faq/)
 
-Example questions: [#387](https://github.com/JonasNilson/idle_master_extended/issues/387)
+Related issues:
+- [#387](https://github.com/JonasNilson/idle_master_extended/issues/387)
 
 ---
 
