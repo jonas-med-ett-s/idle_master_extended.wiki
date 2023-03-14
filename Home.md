@@ -5,18 +5,18 @@ Make sure you understand what Steam Trading Cards are all about:
 
 # 💭 Table of content
 
-### Get started
+### 🧰 Get started
 - [Get started](Get-started)
 - [Interface](Interface)
 
-### Functionality
+### ✨ Functionality
 - [Login methods](Login-methods)
 - [Features](Features)
   - [Fast mode](Fast-mode)
   - [Whitelist mode](Whitelist-mode)
   - [Quick login](Quick-login)
 
-### Troubleshooting
+### 🔨 Troubleshooting
 - [FAQ (Frequently Asked Questions)](FAQ)
 - [Troubleshooting and common solutions](Troubleshooting-and-common-solutions)
   - [Idling complete](Idling-complete)
@@ -25,10 +25,10 @@ Make sure you understand what Steam Trading Cards are all about:
   - [Not able to login](Not-able-to-login)
   - [Delete configurations](Delete-configuration-files)
 
-### Contribute
+### 🎨 Contribute
 - [Contribute](Contribute)
-- [Donate](Donate)
 
-### Miscellaneous
+### 🎁 Miscellaneous
+- [Donate](Donate)
 - [Statistics](wiki/Statistics)
 - [Tips and tricks](Tips-and-tricks)
