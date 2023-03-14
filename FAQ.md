@@ -19,6 +19,7 @@ The card drop rates are handled by the Steam servers. There is nothing Idle Mast
 
 Your drop rate will be depending on your account status.
 
+- [I don't get any cards](https://github.com/JonasNilson/idle_master_extended/issues/402)
 - [I didnt get any cards after a few hours](https://github.com/JonasNilson/idle_master_extended/issues/306)
 - [I don't get cards/cromos](https://github.com/JonasNilson/idle_master_extended/issues/234)
 
