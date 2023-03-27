@@ -2,6 +2,7 @@
 
 Make sure you understand what Steam Trading Cards are all about:
 - [Steam Knowledge Base: Steam Trading Cards](https://support.steampowered.com/kb_article.php?ref=9829-TAFK-1655)
+- [Steam Trading Cards: Frequently Asked Questions](https://steamcommunity.com/tradingcards/faq)
 
 # 💭 Table of content
 
