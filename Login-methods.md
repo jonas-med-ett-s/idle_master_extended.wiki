@@ -20,8 +20,10 @@
 
 1. Copy and paste the cookie data from your browser into the fields and press `Update`:
     - `sessionid`
-    - `steamLoginSecure` (NOTE: Never share this cookie with anyone. Never! It is more valuable than your password.)
-    - `steamParental`/`steamMachineAuth` (not required for all accounts, read more below under **Troubleshooting**)
+    - `steamLoginSecure` 
+        - ⚠ NOTE: Never share this cookie with anyone. Never! It is more valuable than your password.
+    - `steamParental`/`steamMachineAuth`
+        - Not required for all accounts, read more below under **Troubleshooting**
 
 1. Verify that the login was accepted. If not, try the troubleshooting steps described below.
 
