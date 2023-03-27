@@ -1,4 +1,4 @@
-# Idle Master Extended FAQ
+# 💫 FREQUENTLY ASKED QUESTIONS
 
 ---
 
