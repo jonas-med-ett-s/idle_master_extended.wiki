@@ -4,6 +4,8 @@
 
 The current login process of Idle Master Extended is to extract the cookie data you have on the Steam webpage and paste it into Idle Master Extended. Cookie information can be extracted from your browser.
 
+## Step-by-step
+
 1. Login to the official Steam website in your default web browser
 
 1. Find your Steam cookie data in your web browser
