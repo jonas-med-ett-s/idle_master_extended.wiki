@@ -3,7 +3,7 @@ Does your Idle Master Extended application window say `Idling complete`? Or does
 On the other hand, if you don't care about card drops and just want to idle games for hours you can look here:
 * [Whitelist mode](Whitelist-mode)
 
-# Make sure you are eligible for card drops
+# 🎭 Make sure you are eligible for card drops
 
 ## Check your badge page
 * You can inspect what games you are eligible for card drops under your badge page:
