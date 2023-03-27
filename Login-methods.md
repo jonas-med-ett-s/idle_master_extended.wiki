@@ -1,5 +1,5 @@
 # 🍪 Cookies
-|The current login process is to extract the cookie data you have on the Steam webpage and paste it into Idle Master Extended. BEWARE! Never, ever, share your cookie data.|![image](https://user-images.githubusercontent.com/5990550/210383247-5575d503-9d28-46ba-b586-7f8085b9311b.png)|
+|The current login process is to extract the cookie data you have on the Steam webpage and paste it into Idle Master Extended. ⚠ BEWARE! Never, ever, share your cookie data.|![image](https://user-images.githubusercontent.com/5990550/210383247-5575d503-9d28-46ba-b586-7f8085b9311b.png)|
 |--|--|
 
 ## Step-by-step
