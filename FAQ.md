@@ -17,12 +17,12 @@ Related issues: [#387](https://github.com/JonasNilson/idle_master_extended/issue
 
 The card drop rates are handled by the Steam servers. There is nothing Idle Master Extended can do about that.
 
-Your drop rate will be depending on your account status.
+Your drop rate will depend on your account status based on several factors, including the number of games you have refunded recently.
 
 - [I don't get any cards](https://github.com/JonasNilson/idle_master_extended/issues/402)
 - [I didnt get any cards after a few hours](https://github.com/JonasNilson/idle_master_extended/issues/306)
 - [I don't get cards/cromos](https://github.com/JonasNilson/idle_master_extended/issues/234)
-
+- [Trading card drop rate extremely low all of a sudden for me](https://steamcommunity.com/discussions/forum/0/3476233614737982867/)
 ---
 
 ## How can I stop spamming my friends with games Idle Master Extended starts?
