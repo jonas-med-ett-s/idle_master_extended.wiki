@@ -1,4 +1,4 @@
-# Step-by-step
+# ⚙ Step-by-step
 
 1. **Download** the [latest release](https://github.com/JonasNilson/idle_master_extended/releases)
     * Example filename: `idle_master_extended_v1.7.zip`
