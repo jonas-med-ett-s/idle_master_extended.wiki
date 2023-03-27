@@ -22,8 +22,11 @@ Your drop rate will depend on your account status based on several factors, incl
 - [I don't get any cards](https://github.com/JonasNilson/idle_master_extended/issues/402)
 - [I didnt get any cards after a few hours](https://github.com/JonasNilson/idle_master_extended/issues/306)
 - [I don't get cards/cromos](https://github.com/JonasNilson/idle_master_extended/issues/234)
-- [Steam Community: Trading card drop rate extremely low all of a sudden for me](https://steamcommunity.com/discussions/forum/0/3476233614737982867/)
-- [Reddit: About Card drops time](https://www.reddit.com/r/Steam/comments/wofw6y/about_card_drops_time/)
+- Steam Community 
+  - [Trading card drop rate extremely low all of a sudden for me](https://steamcommunity.com/discussions/forum/0/3476233614737982867/)
+- Reddit: 
+  - [About Card drops time](https://www.reddit.com/r/Steam/comments/wofw6y/about_card_drops_time/)
+  - [Trading cards won't drop, even after 2 hours.](https://www.reddit.com/r/Steam/comments/4eqfgs/trading_cards_wont_drop_even_after_2_hours/)
 
 ---
 
