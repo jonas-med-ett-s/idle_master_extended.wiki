@@ -19,9 +19,10 @@ The card drop rates are handled by the Steam servers. There is nothing Idle Mast
 
 Your drop rate will depend on your account status based on several factors, including the number of games you have refunded recently.
 
-- [I don't get any cards](https://github.com/JonasNilson/idle_master_extended/issues/402)
-- [I didnt get any cards after a few hours](https://github.com/JonasNilson/idle_master_extended/issues/306)
-- [I don't get cards/cromos](https://github.com/JonasNilson/idle_master_extended/issues/234)
+- GitHub:
+  - [I don't get any cards](https://github.com/JonasNilson/idle_master_extended/issues/402)
+  - [I didnt get any cards after a few hours](https://github.com/JonasNilson/idle_master_extended/issues/306)
+  - [I don't get cards/cromos](https://github.com/JonasNilson/idle_master_extended/issues/234)
 - Steam Community 
   - [Trading card drop rate extremely low all of a sudden for me](https://steamcommunity.com/discussions/forum/0/3476233614737982867/)
 - Reddit: 
