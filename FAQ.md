@@ -43,11 +43,9 @@ Your drop rate will depend on your account status based on several factors, incl
 
 ## Steam thinks my idled games are installed. What can I do?
 
-For some reason Steam will cache your game status and this can result in them being marked as installed, even though they are not.
-
-The solution includes:
+For some reason Steam will cache your game status and this can result in them being marked as installed, even though they are not. The following should fix the game status cache:
 1. Restarting Steam
-1. Clearing the download cache
+1. Clearing the download cache and restart Steam again
 
 GitHub Issues:
 - [BUG] Steam Library issues](https://github.com/JonasNilson/idle_master_extended/issues/408)
