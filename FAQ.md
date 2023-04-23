@@ -41,6 +41,19 @@ Your drop rate will depend on your account status based on several factors, incl
 
 ---
 
+## Steam thinks my idled games are installed. What can I do?
+
+For some reason Steam will cache your game status and this can result in them being marked as installed, even though they are not.
+
+The solution includes:
+1. Restarting Steam
+1. Clearing the download cache
+
+GitHub Issues:
+- [BUG] Steam Library issues](https://github.com/JonasNilson/idle_master_extended/issues/408)
+
+---
+
 ## Why is Idle Master Extended marked as malware?
 
 A few security vendors are marking Idle Master Extended as suspicious software based on the behavior of the executable. In short there are parts of the program that some anti-malware vendors consider risky, e.g. creating configuration files in the user directory and dropping `steam-idle.exe` plus `steam_api.dll` on startup.
