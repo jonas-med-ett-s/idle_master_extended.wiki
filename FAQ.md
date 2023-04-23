@@ -35,6 +35,7 @@ Your drop rate will depend on your account status based on several factors, incl
 
 - **Alternative A**: Change privacy settings on your profile to stay online without your friends knowing which games you are playing
   - [Invisible mode](https://github.com/JonasNilson/idle_master_extended/issues/346)
+  - ![image](https://user-images.githubusercontent.com/5990550/186978281-9bb63502-ce9a-4379-9f95-b6ba286049b1.png)
 - **Alternative B**: Change your current online status to invisible
 
 ---
