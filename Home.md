@@ -16,7 +16,7 @@ Make sure you understand what Steam Trading Cards are all about:
 - [Features](Features)
   - [Fast mode](Fast-mode)
   - [Whitelist mode](Whitelist-mode)
-  - [Quick login](Quick-login)
+  - [Quick login](Quick-login) (No longer available)
 
 ### 🔨 Troubleshooting
 - [FAQ (Frequently Asked Questions)](FAQ)
