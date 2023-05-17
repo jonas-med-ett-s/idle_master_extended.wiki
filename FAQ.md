@@ -48,7 +48,7 @@ For some reason Steam will cache your game status and this can result in them be
 1. Clearing the download cache and restart Steam again
 
 GitHub Issues:
-- [BUG] Steam Library issues](https://github.com/JonasNilson/idle_master_extended/issues/408)
+- [[BUG] Steam Library issues](https://github.com/JonasNilson/idle_master_extended/issues/408)
 
 ---
 
