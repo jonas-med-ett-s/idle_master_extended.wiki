@@ -18,12 +18,11 @@ All card drops are handled by the Steam servers and you are **not** supposed to 
 
 The card drop rates are handled by the Steam servers. There is nothing Idle Master Extended can do about that.
 
-Your drop rate will depend on your account status based on several factors such as:
-- Steam account status (e.g. [Limited User Accounts](https://help.steampowered.com/en/faqs/view/71D3-35C2-AD96-AA3A))
-- Steam account level 
+Your drop rate will depend on several factors such as:
+- Steam account status (e.g. [Limited User Accounts](https://help.steampowered.com/en/faqs/view/71D3-35C2-AD96-AA3A)).
+- Steam account level.
 - Number of games you have refunded recently. 
-
-Each game publisher can also control how often a card should be dropped in their game.
+- How often a game publisher has set cards to be dropped in their game.
 
 - GitHub Issues:
   - [I don't get any cards](https://github.com/JonasNilson/idle_master_extended/issues/402)
