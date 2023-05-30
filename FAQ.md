@@ -24,6 +24,7 @@ Your drop rate will depend on several factors such as:
 - Number of games you have refunded recently. 
 - How often a game publisher has set cards to be dropped in their game.
 
+Some threads covering this frequently asked question:
 - GitHub Issues:
   - [I don't get any cards](https://github.com/JonasNilson/idle_master_extended/issues/402)
   - [I didnt get any cards after a few hours](https://github.com/JonasNilson/idle_master_extended/issues/306)
