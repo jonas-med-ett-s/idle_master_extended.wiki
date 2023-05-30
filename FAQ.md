@@ -9,6 +9,8 @@ All card drops are handled by the Steam servers. You are not supposed to get all
 - [Make sure you are eligible for card drops](https://github.com/JonasNilson/idle_master_extended/wiki/Idling-complete)
 - [Official Steam Trading Cards FAQ](https://steamcommunity.com/tradingcards/faq/)
 
+If you need support about this issue you should get in contact with Steam support: https://help.steampowered.com/
+
 GitHub Issues:
 - [Free Game card drop](https://github.com/JonasNilson/idle_master_extended/issues/387)
 
@@ -18,7 +20,7 @@ GitHub Issues:
 
 The card drop rates are handled by the Steam servers. There is nothing Idle Master Extended can do about that.
 
-Your drop rate will depend on your account status based on several factors such as Steam account level and the number of games you have refunded recently. If you need support about this issue you should get in contact with Steam support: https://help.steampowered.com/
+Your drop rate will depend on your account status based on several factors such as Steam account level and the number of games you have refunded recently.
 
 - GitHub Issues:
   - [I don't get any cards](https://github.com/JonasNilson/idle_master_extended/issues/402)
