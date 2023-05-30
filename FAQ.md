@@ -6,11 +6,10 @@
 
 There are two possible reasons for not getting card drops for your games:
 1. The game was **free** and does not give you any card drops
-1. You have received all the cards you are eligible for
+1. You have received all the cards you are eligible for ([Make sure you are eligible for card drops](https://github.com/JonasNilson/idle_master_extended/wiki/Idling-complete))
 
 All card drops are handled by the Steam servers and you are **not** supposed to get all the cards for each badge:
 
-- [Make sure you are eligible for card drops](https://github.com/JonasNilson/idle_master_extended/wiki/Idling-complete)
 - [Official Steam Trading Cards FAQ](https://steamcommunity.com/tradingcards/faq/)
 
 ---
