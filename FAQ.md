@@ -35,6 +35,8 @@ Your drop rate will depend on your account status based on several factors such 
 
 ## How can I stop spamming my friends with games Idle Master Extended starts?
 
+Based on that Idle Master Extended will start processes on your computer that Steam thinks are actual games there are two alternatives to hide your currently played games:
+
 - **Alternative A**: Change privacy settings on your profile to stay online without your friends knowing which games you are playing
   - [Invisible mode](https://github.com/JonasNilson/idle_master_extended/issues/346)
   - ![image](https://user-images.githubusercontent.com/5990550/186978281-9bb63502-ce9a-4379-9f95-b6ba286049b1.png)
