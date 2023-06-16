@@ -5,8 +5,8 @@
 ## Why don't I get all the cards for a badge?
 
 There are two possible reasons for not getting card drops for your games:
-1. The game was **free** and does not give you any card drops
-1. You have received all the cards you are eligible for ([Make sure you are eligible for card drops](https://github.com/JonasNilson/idle_master_extended/wiki/Idling-complete))
+1. The game was **free** and does not give you any card drops: ["Games are now given away under 100% off discount, and no longer drop trading cards."](https://twitter.com/SteamDB/status/1106605724078084096)
+1. You have received all the cards you are eligible for: [Make sure you are eligible for card drops](https://github.com/JonasNilson/idle_master_extended/wiki/Idling-complete)
 
 All card drops are handled by the Steam servers and you are **not** supposed to get all the cards for each badge:
 
