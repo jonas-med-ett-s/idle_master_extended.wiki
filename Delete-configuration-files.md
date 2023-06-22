@@ -3,6 +3,8 @@ Some issues can be traced back to the configuration files stored on your local c
 
 ## Find and delete the configuration files
 
+NOTE: The configuration files can be found under `%USERPROFILE%\AppData\Local\IdleMasterExtended\` (you can copy-paste that into Windows Explorer) if you want to browse to them manually.
+
 1. Open Idle Master Extended (v1.8.0 or later)
 
 1. Go to `File > Settings` and press `Browse Local ApplicationData`. This will open the directory for you.
