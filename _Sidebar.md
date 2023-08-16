@@ -16,8 +16,6 @@
 - [Troubleshooting and common solutions](Troubleshooting-and-common-solutions)
   - [Idling complete](Idling-complete)
   - [Steam is not running](Steam-is-not-running)
-  - [Error messages](Error-messages)
-  - [Not able to login](Not-able-to-login)
   - [Delete configurations](Delete-configuration-files)
 
 ### Contribute
