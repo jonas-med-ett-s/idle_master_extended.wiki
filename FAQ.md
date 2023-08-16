@@ -61,7 +61,7 @@ GitHub Issues:
 
 ## Why is Idle Master Extended marked as malware?
 
-A few security vendors are marking Idle Master Extended as suspicious software based on the behavior of the executable. In short there are parts of the program that some anti-malware vendors consider risky, e.g. creating configuration files in the user directory and dropping `steam-idle.exe` plus `steam_api.dll` on startup.
+A few security vendors are marking Idle Master Extended as suspicious software based on the behavior of the executable ([this is true for the original Idle Master as well](https://github.com/jshackles/idle_master/commit/54c29261403d631702aefde4f7cc99057d36d7c5#commitcomment-29700996)). In short there are parts of the program that some anti-malware vendors consider risky, e.g. creating configuration files in the user directory and dropping `steam-idle.exe` plus `steam_api.dll` on startup.
 
 - More details: [Virustotal report for v1.8.0](https://www.virustotal.com/gui/file/2506efaa1999e2b443caeb9705f8cf095d5e3167ba8ec1a5b51cd07acc2fbfa8/detection)
   - ![image](https://user-images.githubusercontent.com/5990550/187280023-aac91fdc-afba-4e76-84d5-5b4ae982d8ec.png)
