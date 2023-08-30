@@ -8,9 +8,11 @@ webBrowserAuthentication.Document.InvokeScript("LoginUsingSteamClient", new obje
 ```
 
 ## Sources
-The current Steam login page Javascript: https://steamcommunity.com/public/shared/javascript/shared_global.js
+The current Steam login page Javascript: 
+- https://steamcommunity.com/public/shared/javascript/shared_global.js
 
-A cached version of the Javascript function is available here: https://github.com/SteamDB2/Steam-Client/blob/7662b957d1e6a686f98575174df7a29adeadbc64/steamcommunity.com/public/shared/javascript/shared_global.js#L4271
+A cached version of the Javascript function is available here:
+- https://github.com/SteamDB2/Steam-Client/blob/7662b957d1e6a686f98575174df7a29adeadbc64/steamcommunity.com/public/shared/javascript/shared_global.js#L4271
 
 ## (Legacy) Description
 If you have Steam running it is possible to login without entering any credentials. This way of logging avoids having your to enter your Steam credentials into the Idle Master Extended application.
