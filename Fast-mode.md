@@ -8,7 +8,7 @@ Previously you could not get card drops before reaching the limit of refundabili
 - If your account require 2+ hours of gameplay (most likely if you have refunded games previously) it is best to run them simultaneously until that limit is reached and then switch to fast mode
 - Running games individually is mainly to avoid spamming game started notifications to your friends
 
-# Fast mode details
+# Fast mode process
 1. Start by idling multiple games at once (maximum simultaneous at 30) for 5 minutes
 1. Stop the idling and close all running processes
 1. Load the badge page again to see how many new cards have been dropped
