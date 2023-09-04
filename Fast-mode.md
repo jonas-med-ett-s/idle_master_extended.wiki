@@ -4,7 +4,7 @@ Fast mode was developed to try and get the card drops as fast as possible, but h
 
 Previously you could not get card drops before reaching the limit of refundability at 2 hours of gameplay.
 
-- Fast mode: idle games simultaneously for 15 minutes, start each game individually for 5 seconds, and repeat until all cards have dropped. [Read more on the wiki page](https://github.com/JonasNilson/idle_master_extended/wiki/Fast-mode)
+- Fast mode: idle games simultaneously for 5 minutes, start each game individually for 5 seconds, and repeat until all cards have dropped. [Read more on the wiki page](https://github.com/JonasNilson/idle_master_extended/wiki/Fast-mode)
 - If your account require 2+ hours of gameplay (most likely if you have refunded games previously) it is best to run them simultaneously until that limit is reached and then switch to fast mode
 - Running games individually is mainly to avoid spamming game started notifications to your friends
 
