@@ -1,10 +1,10 @@
 # 🍪 Cookie login
-|The current login process is to extract the cookie data you have on the Steam webpage and paste it into Idle Master Extended.<br/><br/>⚠ BEWARE! Never, ever, share your cookie data ⚠|![image](https://user-images.githubusercontent.com/5990550/210383247-5575d503-9d28-46ba-b586-7f8085b9311b.png)|
+|The current login process is to extract the cookie data you have on the <ins>Steam Community</ins> webpage and paste it into Idle Master Extended.<br/><br/>⚠ BEWARE! Never, ever, share your cookie data ⚠|![image](https://user-images.githubusercontent.com/5990550/210383247-5575d503-9d28-46ba-b586-7f8085b9311b.png)|
 |--|--|
 
 ## Step-by-step
 
-1. Login to the official Steam website in your default web browser
+1. Login to the official <ins>Steam Community</ins> website in your web browser (NOTE: Steam Store cookies does not work)
 
 1. Find your Steam cookie data in your web browser
     
