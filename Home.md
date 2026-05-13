@@ -29,6 +29,5 @@ Make sure you understand what Steam Trading Cards are all about:
 - [Contribute](Contribute)
 
 ### 🎁 Miscellaneous
-- [Donate](Donate)
 - [Statistics](wiki/Statistics)
 - [Tips and tricks](Tips-and-tricks)
