@@ -20,7 +20,6 @@
 
 ### Contribute
 - [Contribute](Contribute)
-- [Donate](Donate)
 
 ### Miscellaneous
 - [Statistics](wiki/Statistics)
